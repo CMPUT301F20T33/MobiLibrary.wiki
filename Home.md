@@ -10,3 +10,4 @@
 
 ## Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/User-Stories)
+* [Product UML](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Project UML)
