@@ -1,12 +1,12 @@
-*Subject to change
+**Screen Descriptions**
 
+![](https://i.ibb.co/QdZHZS8/Screenshot-63.png)
+![](https://i.ibb.co/0KF9xRX/Screenshot-64.png)
+![](https://i.ibb.co/QfzJRs7/Screenshot-65.png)
+![](https://i.ibb.co/w0GXRHq/Screenshot-66.png)
+![](https://i.ibb.co/RHwfxrJ/Screenshot-67.png)
+![](https://i.ibb.co/9NNwhnB/Screenshot-68.png)
 
-
-![](https://i.ibb.co/X5RZ6Sk/Screenshot-42.png)
-![](https://i.ibb.co/M94XVZw/Screenshot-37.png)
-![](https://i.ibb.co/HV3RHYk/Screenshot-43.png)
-![](https://i.ibb.co/TRbJJK6/Screenshot-44.png)
-![](https://i.ibb.co/1bWqh8c/Screenshot-45.png)
 
 
 testt
