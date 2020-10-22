@@ -13,15 +13,6 @@ As an owner, I want to add a book in my books, each denoted with a clear, suitab
 
 **Risk Level:** Medium
 
-As an owner, I want the book description by scanning it off the book (at least the ISBN).
-
-**Rationale:** So that I can get the details of the books easily or add a book faster.
-
-## **US 01.02.01**
-**Story Points:** 5
-
-**Risk Level:** Medium
-
 As an owner, I want the book description by scanning it off the book (at least the ISBN) 
 
 **Rationale:** So that I can get the details of the books easily or add a book faster.
