@@ -12,3 +12,6 @@
 * [Product Backlog](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/User-Stories)
 * [Product UML](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Project-UML)
 * [User Interface Mockups/Storyboard Sequences](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/User-Interface-Mockups-&-Storyboard-Sequences)
+
+## Project Part 3 
+* [Project Sources](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Project-Sources)
