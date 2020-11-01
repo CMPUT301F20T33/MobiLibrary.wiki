@@ -1,2 +1,3 @@
 **Project Sources:**
 * Camera intent: how to use the camera and obtain data: https://www.geeksforgeeks.org/android-how-to-open-camera-through-intent-and-display-captured-image/
+* Converting a bitmap to serializable object: https://stackoverflow.com/questions/11519691/passing-image-from-one-activity-another-activity, author: Dipak Keshariya, date published: Jul 17, 2012, licensed: cc by-sa. rev 2020.10.30.37923
