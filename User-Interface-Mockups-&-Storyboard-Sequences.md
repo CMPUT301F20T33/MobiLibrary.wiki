@@ -16,5 +16,5 @@
 ![Owner - add/edit book](https://i.imgur.com/ehXkdmK.png)
 ![User Notifications - borrow/lend](https://i.imgur.com/Iz2nwFH.png)
 ![Borrower - request book](https://i.imgur.com/dHKJW0f.png)
-![Borrower - return book](https://i.imgur.com/tBK9q9o.png)
+![](https://i.ibb.co/1XndFk4/Screenshot-74.png)
 ![Owner - receive book](https://i.imgur.com/xnAKrZP.png)
