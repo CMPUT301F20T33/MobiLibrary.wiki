@@ -15,3 +15,6 @@
 
 ## Project Part 3 
 * [Project Sources](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Project-Sources)
+* [Product Backlog(UPDATED)]
+* [Product UML(UPDATED)]
+* [User Interface Mockups/Storyboard Sequences(UPDATED)](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/User-Interface-Mockups-&-Storyboard-Sequences)
