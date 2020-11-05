@@ -15,6 +15,7 @@ Meeting on Discord to assign User Stories:
 
 Tasks accomplished this sprint that does not directly relate to User Stories
 * Nguyen: SignUp/LogIn UI, FireStore Initialization
+* Kimberly: Creating content.xml
 
 **October 27**  
 Meeting with T.A.
