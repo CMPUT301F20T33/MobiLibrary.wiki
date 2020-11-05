@@ -34,6 +34,7 @@ Meeting on Discord to assign User Stories
 
 Tasks accomplished this sprint that does not directly relate to User Stories
 * Nguyen: FireStore Integration
+* Kimberly: updating UML
 
 **November 3**  
 Meeting with T.A. and Demo
