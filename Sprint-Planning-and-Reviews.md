@@ -27,3 +27,6 @@ Meeting on Discord to assign User Stories
 * Chloe: US 04.01.01, US 04.03.01
 * Jill: US 03.01.01, US 03.02.01
 * Nguyen: US 03.01.01, US 03.02.01
+
+**November 3**  
+Meeting with T.A. and Demo
