@@ -4,3 +4,7 @@
 * <a href="https://iconscout.com/icon/delete-737" target="_blank">Delete Icon</a> by <a href="https://iconscout.com/contributors/jemismali">Jemis Mali</a> on <a href="https://iconscout.com">Iconscout</a>, License: CC BY-NC 4.0.
 * <a href="https://www.iconsdb.com/green-icons/checkmark-icon.html">Checkmark icon</a> by icons8, License: CC BY-ND 3.0.
 * <a href="https://www.instagram.com/p/Bsa00IuH2sq/">Start page background</a> by geminnorum
+* <a href="">Default profile picture</a> by <a href="https://depositphotos.com/portfolio-1017817.html">Sandralise</a>
+* <a href="https://www.vecteezy.com/free-vector/libro">Libro</a> from Vectors by Vecteezy, used as part of logo design  
+
+All other images/vectors are personally created for the use of this project.
