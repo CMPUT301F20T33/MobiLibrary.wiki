@@ -8,13 +8,19 @@
 * Nguyen Vu
 * Arakkal Sureshbabu Sooraj
 
+## Project Attributions
+* [Code Credits](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Code-Sources)
+* [Photo Credits](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Image-Attributions)
+
 ## Project Part 2 Deliverables
 * [User Stories](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/User-Stories)
 * [Product UML](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Project-UML)
 * [User Interface Mockups/Storyboard Sequences](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/User-Interface-Mockups-&-Storyboard-Sequences)
 
-## Project Part 3 & 4
-* [Project Sources](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Project-Sources)
+## Project Part 3
 * [Product Backlog](https://github.com/CMPUT301F20T33/MobiLibrary/projects/1)
-* [Product UML (UPDATED)](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Project-UML-v2.0)
-* [Sprint Planning and Reviews](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Sprint-Planning-and-Reviews)
+* [Product UML V2](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Project-UML-v2.0)
+* [Work Distribution & Meeting Summaries](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Sprint-Planning-and-Reviews-(Part-3))
+
+## Project Part 4
+* [Work Distribution & Meeting Summaries](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Sprint-Planning-and-Reviews-(Part-4))
