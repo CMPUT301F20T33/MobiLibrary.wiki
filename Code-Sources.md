@@ -1,4 +1,4 @@
-**Project Sources:**
+**Code Sources:**
 * Camera intent: how to use the camera and obtain data: https://www.geeksforgeeks.org/android-how-to-open-camera-through-intent-and-display-captured-image/
 * Converting a bitmap to serializable object and converting it back: https://stackoverflow.com/questions/13854742/byte-array-of-image-into-imageview, Author: Dipak Keshariya, published:  Dec 13, 2012, license: cc by-sa. rev 2020.10.30.37923
 * Dealing with asynchronous data for the listener: https://stackoverflow.com/questions/48499310/how-to-return-a-documentsnapshot-as-a-result-of-a-method, Author: Alex Mamo, published: Jan 29, 2018, license: cc by-sa. rev 2020.10.30.37923
@@ -12,3 +12,7 @@ https://www.youtube.com/watch?v=JT8jKshHVXU, Account: Technical Skillz, publishe
 https://stackoverflow.com/questions/12947620/email-address-validation-in-android-on-edittext, Author: user1737884, published: April 4, 2013, license: cc by-sa.
 * Sending in a custom object into Firestore (user registration):
 https://stackoverflow.com/questions/55129887/problem-converting-documentsnapshot-to-custom-object, Author: Yuval Anteby, published: March 12, 2019, license: cc by-sa.
+* Searching in a ListView: https://stackoverflow.com/questions/23422072/searchview-in-listview-having-a-custom-adapter, Author: Haresh Chhelana, published: May 2, 2014, license: cc by-sa.
+* Searching in a ListView: https://stackoverflow.com/questions/46485111/list-view-search-is-not-working-on-item-click-returns-original-item-position, Author: steevoo, published: September 29, 2017, license: cc by-sa
+* Check if search constraint is numeric: https://stackoverflow.com/questions/1102891/how-to-check-if-a-string-is-numeric-in-java, author: CraigTP, published: July 9, 2009, license: cc by-sa
+* Random phone number generator: https://stackoverflow.com/questions/4574713/generate-random-number-with-restrictions, author: Andrew T Finnell, published: January 1, 2011, license: cc by-sa
