@@ -23,4 +23,5 @@
 * [Work Distribution & Meeting Summaries](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Sprint-Planning-and-Reviews-(Part-3))
 
 ## Project Part 4
+* [Addressing Feedback](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Addressing-Feedback)
 * [Work Distribution & Meeting Summaries](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Sprint-Planning-and-Reviews-(Part-4))
