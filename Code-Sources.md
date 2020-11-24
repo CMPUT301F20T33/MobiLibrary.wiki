@@ -16,3 +16,4 @@ https://stackoverflow.com/questions/55129887/problem-converting-documentsnapshot
 * Searching in a ListView: https://stackoverflow.com/questions/46485111/list-view-search-is-not-working-on-item-click-returns-original-item-position, Author: steevoo, published: September 29, 2017, license: cc by-sa
 * Check if search constraint is numeric: https://stackoverflow.com/questions/1102891/how-to-check-if-a-string-is-numeric-in-java, author: CraigTP, published: July 9, 2009, license: cc by-sa
 * Random phone number generator: https://stackoverflow.com/questions/4574713/generate-random-number-with-restrictions, author: Andrew T Finnell, published: January 1, 2011, license: cc by-sa
+* Re-authentication dialog fragment: https://stackoverflow.com/questions/2620444/how-to-prevent-a-dialog-from-closing-when-a-button-is-clicked, Author: Sogger, Published: March 25, 2013
