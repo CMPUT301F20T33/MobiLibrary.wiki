@@ -11,7 +11,7 @@ Meeting on Discord to assign User Stories:
 * Natalia: US 01.06.01, US 01.07.01
 * Chloe: US 01.02.01
 * Jill: US 02.02.01, US 02.03.01
-* Nguyen: US 02.01.0
+* Nguyen: US 02.01.01
 
 Tasks accomplished this sprint that does not directly relate to User Stories
 * Nguyen: SignUp/LogIn UI, FireStore Initialization
@@ -35,6 +35,7 @@ Meeting on Discord to assign User Stories
 Tasks accomplished this sprint that does not directly relate to User Stories
 * Nguyen: FireStore Integration
 * Kimberly: updating UML
+* Chloe: Bottom navigation bar set-up
 
 **November 3**  
 Meeting with T.A. and Demo 
