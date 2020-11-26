@@ -2,19 +2,23 @@
 Adding numbers for aggregations in the OOD analysis  
 Documenting what the points and risks were for each user story  
 Create a document outlining how concerns were addressed  
+`Created Addressing Feedback Page on the Wiki`  
   
 **Code Base:**  
 Couldn't seem to get past log in & creating account said it already existed every time / kept returning to login page without clear indication  
   
 **Code Documentation:**  
 No javadocs included  
+`Included javadocs`  
   
 **Test Cases:**  
 Many tests failed / merge conflict  
   
 **OOD:**  
 Blue classes and their arrows were a bit confusing (Are arrows aggregation or a sort of 'functional' behavior?)  
+`Decided to remove the blue classes and their arrows altogether`  
 Book class seems overloaded (status functions could be another class and could be enumeration instead of strings)  
+`Removed id attribute from Book class`   
   
 **Product Backlog:**  
   
