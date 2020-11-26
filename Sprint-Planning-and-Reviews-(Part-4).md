@@ -18,3 +18,8 @@ Tasks accomplished this sprint that does not directly relate to User Stories
 
 **November 17**  
 Meeting with T.A. & Part 3 demo
+
+**November 24**  
+Meeting with T.A.  
+Group Meeting to discuss final deadlines  
+Goal: be done code by Saturday, November 28 to record demo
