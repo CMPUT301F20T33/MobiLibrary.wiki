@@ -7,4 +7,4 @@
 * <a href="">Default profile picture</a> by <a href="https://depositphotos.com/portfolio-1017817.html">Sandralise</a>
 * <a href="https://www.vecteezy.com/free-vector/libro">Libro</a> from Vectors by Vecteezy, used as part of logo design  
 
-All other images/vectors are personally created for the use of this project.
+All other images/vectors are from Android Studio or personally created for the use of this project.
