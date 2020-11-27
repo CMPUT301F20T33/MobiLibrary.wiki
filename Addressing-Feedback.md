@@ -24,7 +24,8 @@ Book class seems overloaded (status functions could be another class and could b
 **Product Backlog:**  
   
 **User Interface:**  
-Add description to some of the arrows in the storyboard  
+Lack of description of arrows and what they do
+`Add a description to some of the arrows in the storyboard`
   
 **Sprint Planning and Reviews:**  
 Add more detail to weekly plans  
