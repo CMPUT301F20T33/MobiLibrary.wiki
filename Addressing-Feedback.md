@@ -9,7 +9,7 @@ Couldn't seem to get past log in & creating account said it already existed ever
   
 **Code Documentation:**  
 No javadocs included  
-`Included javadocs`  
+`Included javadocs` 
   
 **Test Cases:**  
 Many tests failed / merge conflict  
