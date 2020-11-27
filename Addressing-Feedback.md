@@ -35,4 +35,5 @@ For part 4, practice and write up a script on how we would present it
 Contributions to code base  
   
 **Relative Quality:**  
-Relative inconsistencies (failing of tests, functionality of last commit)  
+Relative inconsistencies (failing of tests, functionality of last commit)
+`Updating tests to be compatible with current implementation and fixed functionality of last commit`
