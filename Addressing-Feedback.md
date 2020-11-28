@@ -24,7 +24,7 @@ Book class seems overloaded (status functions could be another class and could b
 **Product Backlog:**  
   
 **User Interface:**  
-Lack of description of arrows and what they do
+Lack of description of arrows and what they do  
 `Add a description to some of the arrows in the storyboard`
   
 **Sprint Planning and Reviews:**  
@@ -37,5 +37,5 @@ For part 4, practice and write up a script on how we would present it
 Contributions to code base  
   
 **Relative Quality:**  
-Relative inconsistencies (failing of tests, functionality of last commit)
+Relative inconsistencies (failing of tests, functionality of last commit)  
 `Updating tests to be compatible with current implementation and fixed functionality of last commit`
