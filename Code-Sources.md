@@ -19,4 +19,4 @@ https://stackoverflow.com/questions/55129887/problem-converting-documentsnapshot
 * Random phone number generator: https://stackoverflow.com/questions/4574713/generate-random-number-with-restrictions, author: Andrew T Finnell, published: January 1, 2011, license: cc by-sa
 * Re-authentication dialog fragment: https://stackoverflow.com/questions/2620444/how-to-prevent-a-dialog-from-closing-when-a-button-is-clicked, Author: Sogger, Published: March 25, 2013
 * Adding a shadow effect to button: https://stackoverflow.com/questions/47674828/how-to-add-a-blurred-drop-shadow-to-a-button, Author: Fruit, published: September 14, 2018, license: cc by-sa
-*implementing searchView with google map:https://www.youtube.com/watch?v=mYHuFEaltkk, Author: info for You, published: May 12,2019. no licenses
+* implementing searchView with google map:https://www.youtube.com/watch?v=mYHuFEaltkk, Author: info for You, published: May 12,2019. no licenses
