@@ -31,7 +31,7 @@ Lack of description of arrows and what they do
 Add more detail to weekly plans  
   
 **Tangible Demo:**  
-For part 4, practice and write up a script on how we would present it 
+For part 4, practice and write up a script on how we would present it  
 `Met up and created script on a doc together` 
   
 **Tool Practices:**  
