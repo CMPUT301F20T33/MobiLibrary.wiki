@@ -18,7 +18,7 @@ Many tests failed / merge conflict
 **OOD:**  
 Blue classes and their arrows were a bit confusing (Are arrows aggregation or a sort of 'functional' behavior?)  
 `Decided to remove the blue classes and their arrows altogether`  
-Book class seems overloaded (status functions could be another class and could be enumeration instead of strings)  
+Book class seems overloaded   
 `Removed id attribute from Book class`   
   
 **Product Backlog:**  
