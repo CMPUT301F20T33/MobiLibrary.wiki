@@ -1,7 +1,8 @@
 **Addressing concerns with Part 3 Feedback:**  
 Adding numbers for aggregations in the OOD analysis  
 `Added numbers for aggregations`  
-Documenting what the points and risks were for each user story  
+Documenting what the points and risks were for each user story 
+`Added sign-up and risk explanations and documented the points/risks for each user story`   
 Create a document outlining how concerns were addressed  
 `Created Addressing Feedback Page on the Wiki`  
   
