@@ -28,7 +28,7 @@ Book class seems overloaded
   
 **User Interface:**  
 Lack of description of arrows and what they do  
-`Add a description to some of the arrows in the storyboard`
+`Added a description to some of the arrows in the storyboard, and updated layouts to match app`  
   
 **Sprint Planning and Reviews:**  
 Add more detail to weekly plans  
