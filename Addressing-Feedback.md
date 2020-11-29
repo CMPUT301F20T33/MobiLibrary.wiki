@@ -8,6 +8,7 @@ Create a document outlining how concerns were addressed
   
 **Code Base:**  
 Couldn't seem to get past log in & creating account said it already existed every time / kept returning to login page without clear indication  
+`fixed`  
   
 **Code Documentation:**  
 No javadocs included  
