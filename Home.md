@@ -27,3 +27,4 @@
 * [Work Distribution & Meeting Summaries](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Sprint-Planning-and-Reviews-(Part-4))
 * [Javadoc](https://github.com/CMPUT301F20T33/MobiLibrary/tree/master/Code/app/JavaDoc)
 * [Product UML V3](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Project-UML-V3.0)
+* [Product Backlog](https://github.com/CMPUT301F20T33/MobiLibrary/projects/1)
