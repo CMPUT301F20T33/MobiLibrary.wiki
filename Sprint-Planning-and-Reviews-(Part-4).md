@@ -13,8 +13,9 @@ Meeting to discuss demo & get on the same page about current tasks
 * Nguyen: US 04.04.04, US 05.01.01, US 05.02.01, US 05.04.01, US 06.03.01
 
 Tasks accomplished this sprint that does not directly relate to User Stories
-* Kimberly: Set up continuous integration
-* Jill: Modified all app layouts/logos to better match mockup
+* Kimberly: Set up continuous integration, updated UML
+* Natali: updated UML
+* Jill: Modified all app layouts/logos to better match mockup, edited video demo
 
 **November 17**  
 Meeting with T.A. & Part 3 demo
