@@ -22,3 +22,4 @@ https://stackoverflow.com/questions/55129887/problem-converting-documentsnapshot
 * implementing searchView with google map: https://www.youtube.com/watch?v=mYHuFEaltkk, Author: info for You, published: May 12,2019. no licenses
 * implementing google API key: https://developers.google.com/places/web-service/get-api-key, Author: Google Maps platform, published: Sept 19, 2020.
 license: Apache 2.0 License.
+* implementing notifications: https://www.youtube.com/watch?v=Lk012ZP7dMk, Account: Atif Pervaiz, published: Jan 31, 2020
