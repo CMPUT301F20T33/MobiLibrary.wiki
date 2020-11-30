@@ -32,6 +32,7 @@ Lack of description of arrows and what they do
   
 **Sprint Planning and Reviews:**  
 Add more detail to weekly plans  
+`Added meeting summaries and goal`  
   
 **Tangible Demo:**  
 For part 4, practice and write up a script on how we would present it  
