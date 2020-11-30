@@ -14,8 +14,8 @@ Meeting to discuss demo & get on the same page about current tasks
 
 Tasks accomplished this sprint that does not directly relate to User Stories
 * Kimberly: Set up continuous integration, updated UML
-* Natali: updated UML
-* Jill: Modified all app layouts/logos to better match mockup, edited video demo
+* Natalia: updated UML
+* Jill: Modified all app layouts/logos to better match mockup
 
 **November 17**  
 Meeting with T.A. & Part 3 demo
@@ -23,4 +23,8 @@ Meeting with T.A. & Part 3 demo
 **November 24**  
 Meeting with T.A.  
 Group Meeting to discuss final deadlines  
-Goal: be done code by Saturday, November 28 to record demo
+Goal: be done code by Saturday, November 28 to record demo  
+Demo video: edited by Jill
+
+**November 30**  
+Project part 4 due
