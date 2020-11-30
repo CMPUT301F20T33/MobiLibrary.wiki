@@ -10,7 +10,7 @@
 
 ## Project Attributions
 * [Code Credits](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Code-Sources)
-* [Photo Credits](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Image-Attributions)
+* [Media Credits](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Image-&-Video-Attributions)
 
 ## Project Part 2 Deliverables
 * [User Stories](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/User-Stories)
