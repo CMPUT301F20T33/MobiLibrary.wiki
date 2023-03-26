@@ -8,6 +8,9 @@
 * Nguyen Vu
 * Arakkal Sureshbabu Sooraj
 
+## Demo Video
+https://drive.google.com/file/d/17a5Ku1gbrIqqWongq8DNw87nulS4A793/view?usp=sharing
+
 ## Project Attributions
 * [Code Credits](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Code-Sources)
 * [Media Credits](https://github.com/CMPUT301F20T33/MobiLibrary/wiki/Image-&-Video-Attributions)
